@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadarPuncak — Status & Cuaca Pendakian Jawa Timur</title>
+  <meta name="description" content="Informasi status dan cuaca terkini gunung di Jawa Timur untuk pendaki.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27 12 8l6 11 3-5 9 13z" fill="currentColor"/></svg>
+        <span>Radar<b>Puncak</b></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">BERANDA</a>
+        <a href="#daftar">DAFTAR GUNUNG</a>
+        <a href="#cuaca">CUACA</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="beranda">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">🏔 Jawa Timur · Informasi Pendakian</p>
+        <h1>INFORMASI STATUS &amp; CUACA<br>GUNUNG JAWA TIMUR</h1>
+        <p>Update resmi status pendakian dan prakiraan cuaca terkini<br>untuk pendaki di Jawa Timur.</p>
+      </div>
+      <div class="hero-mountains" aria-hidden="true">
+        <svg viewBox="0 0 1440 220" preserveAspectRatio="none">
+          <path d="M0 150 160 90 300 140 480 60 640 130 800 70 960 135 1120 65 1300 125 1440 90V220H0z" fill="rgba(0,0,0,0.25)"/>
+          <path d="M0 180 180 130 320 165 500 100 660 160 840 110 1020 165 1200 100 1380 155 1440 130V220H0z" fill="rgba(0,0,0,0.4)"/>
+          <path d="M0 200 200 165 380 185 560 150 720 185 900 155 1080 190 1260 160 1440 185V220H0z" fill="rgba(0,0,0,0.6)"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== TOOLBAR / SEARCH ===== -->
+    <section class="toolbar-section" id="daftar">
+      <div class="toolbar-inner">
+        <label class="search-wrap">
+          <input type="search" id="searchInput" placeholder="Cari nama gunung..." autocomplete="off">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </label>
+        <label class="filter-wrap">
+          <select id="filterStatus">
+            <option value="">Filter: Semua Status</option>
+            <option value="buka">Buka</option>
+            <option value="waspada">Waspada</option>
+            <option value="tutup">Tutup</option>
+          </select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </label>
+      </div>
+    </section>
+
+    <!-- ===== GRID KARTU GUNUNG ===== -->
+    <section class="grid-section" id="cuaca">
+      <div class="gunung-grid" id="gunungGrid">
+        <!-- diisi oleh JS -->
+      </div>
+      <p class="empty-msg" id="emptyMsg" hidden>Tidak ada gunung yang cocok.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Radar<b>Puncak</b></p>
+      <p>© 2026 RadarPuncak · Data cuaca oleh <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></p>
+      <p>Informasi aturan bersumber dari pengelola resmi. Selalu cek kondisi terbaru sebelum mendaki.</p>
+    </div>
+  </footer>
+
+  <script src="data/fallback.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
