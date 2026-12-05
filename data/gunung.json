@@ -1,8 +1,0 @@
-[
-  { "id": "semeru",       "nama": "Semeru",           "tinggi": 3676, "lat": -8.1077, "lon": 112.9220, "wilayah": "Lumajang & Malang" },
-  { "id": "bromo",        "nama": "Bromo",            "tinggi": 2329, "lat": -7.9425, "lon": 112.9530, "wilayah": "Probolinggo, Pasuruan, Malang, Lumajang" },
-  { "id": "arjuno",       "nama": "Arjuno-Welirang",  "tinggi": 3339, "lat": -7.7650, "lon": 112.5800, "wilayah": "Malang, Pasuruan & Mojokerto" },
-  { "id": "penanggungan", "nama": "Penanggungan",     "tinggi": 1653, "lat": -7.6167, "lon": 112.6286, "wilayah": "Mojokerto & Pasuruan" },
-  { "id": "raung",        "nama": "Raung",            "tinggi": 3344, "lat": -8.1250, "lon": 114.0420, "wilayah": "Banyuwangi, Bondowoso & Jember" },
-  { "id": "argopuro",     "nama": "Argopuro",         "tinggi": 3088, "lat": -7.9690, "lon": 113.5620, "wilayah": "Probolinggo, Jember & Situbondo" }
-]
